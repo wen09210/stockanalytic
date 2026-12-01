@@ -1517,5 +1517,19 @@
       "bullish_pct": 29.4,
       "bearish_pct": 70.6
     }
+  },
+  "2026-12-01": {
+    "title": "■ [閒聊] 2026/12/01 盤後閒聊",
+    "url": "https://disp.cc/b/Stock/imHP",
+    "pushes": 178,
+    "sentiment": {
+      "bullish": 5,
+      "bearish": 19,
+      "neutral": 155,
+      "total": 179,
+      "scored": 24,
+      "bullish_pct": 20.8,
+      "bearish_pct": 79.2
+    }
   }
 }
