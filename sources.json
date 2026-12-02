@@ -1531,5 +1531,19 @@
       "bullish_pct": 20.8,
       "bearish_pct": 79.2
     }
+  },
+  "2026-12-02": {
+    "title": "■ [閒聊] 2026/12/02 盤後閒聊",
+    "url": "https://disp.cc/b/Stock/imOO",
+    "pushes": 1443,
+    "sentiment": {
+      "bullish": 47,
+      "bearish": 159,
+      "neutral": 1238,
+      "total": 1444,
+      "scored": 206,
+      "bullish_pct": 22.8,
+      "bearish_pct": 77.2
+    }
   }
 }
