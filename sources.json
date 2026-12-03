@@ -1545,5 +1545,19 @@
       "bullish_pct": 22.8,
       "bearish_pct": 77.2
     }
+  },
+  "2026-12-03": {
+    "title": "■ [閒聊] 2026/12/03 盤後閒聊",
+    "url": "https://disp.cc/b/Stock/imUY",
+    "pushes": 1442,
+    "sentiment": {
+      "bullish": 59,
+      "bearish": 120,
+      "neutral": 1264,
+      "total": 1443,
+      "scored": 179,
+      "bullish_pct": 33.0,
+      "bearish_pct": 67.0
+    }
   }
 }
