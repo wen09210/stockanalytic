@@ -1601,5 +1601,19 @@
       "bullish_pct": 27.0,
       "bearish_pct": 73.0
     }
+  },
+  "2026-12-08": {
+    "title": "■ [閒聊] 2026/12/07 盤後閒聊",
+    "url": "https://disp.cc/b/Stock/inga",
+    "pushes": 1446,
+    "sentiment": {
+      "bullish": 78,
+      "bearish": 159,
+      "neutral": 1210,
+      "total": 1447,
+      "scored": 237,
+      "bullish_pct": 32.9,
+      "bearish_pct": 67.1
+    }
   }
 }
