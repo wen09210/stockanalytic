@@ -1615,5 +1615,19 @@
       "bullish_pct": 32.9,
       "bearish_pct": 67.1
     }
+  },
+  "2026-12-09": {
+    "title": "■ [閒聊] 2026/12/08 盤後閒聊",
+    "url": "https://disp.cc/b/Stock/inlv",
+    "pushes": 1419,
+    "sentiment": {
+      "bullish": 66,
+      "bearish": 136,
+      "neutral": 1218,
+      "total": 1420,
+      "scored": 202,
+      "bullish_pct": 32.7,
+      "bearish_pct": 67.3
+    }
   }
 }
