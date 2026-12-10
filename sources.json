@@ -1629,5 +1629,19 @@
       "bullish_pct": 32.7,
       "bearish_pct": 67.3
     }
+  },
+  "2026-12-10": {
+    "title": "■ [閒聊] 2026/12/09 盤後閒聊",
+    "url": "https://disp.cc/b/Stock/inr3",
+    "pushes": 1409,
+    "sentiment": {
+      "bullish": 70,
+      "bearish": 108,
+      "neutral": 1232,
+      "total": 1410,
+      "scored": 178,
+      "bullish_pct": 39.3,
+      "bearish_pct": 60.7
+    }
   }
 }
