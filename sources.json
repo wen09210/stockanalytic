@@ -1643,5 +1643,19 @@
       "bullish_pct": 39.3,
       "bearish_pct": 60.7
     }
+  },
+  "2026-12-11": {
+    "title": "■ [閒聊] 2026/12/11 盤後閒聊",
+    "url": "https://disp.cc/b/Stock/inBK",
+    "pushes": 1452,
+    "sentiment": {
+      "bullish": 55,
+      "bearish": 136,
+      "neutral": 1262,
+      "total": 1453,
+      "scored": 191,
+      "bullish_pct": 28.8,
+      "bearish_pct": 71.2
+    }
   }
 }
