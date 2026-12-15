@@ -1699,5 +1699,19 @@
       "bullish_pct": 26.7,
       "bearish_pct": 73.3
     }
+  },
+  "2026-12-15": {
+    "title": "■ [閒聊] 2026/12/15 盤後閒聊",
+    "url": "https://disp.cc/b/Stock/inW2",
+    "pushes": 1445,
+    "sentiment": {
+      "bullish": 100,
+      "bearish": 124,
+      "neutral": 1222,
+      "total": 1446,
+      "scored": 224,
+      "bullish_pct": 44.6,
+      "bearish_pct": 55.4
+    }
   }
 }
