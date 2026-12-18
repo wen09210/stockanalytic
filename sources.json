@@ -1741,5 +1741,19 @@
       "bullish_pct": 50.6,
       "bearish_pct": 49.4
     }
+  },
+  "2026-12-18": {
+    "title": "■ [閒聊] 2026/12/18 盤後閒聊",
+    "url": "https://disp.cc/b/Stock/iocO",
+    "pushes": 1377,
+    "sentiment": {
+      "bullish": 71,
+      "bearish": 99,
+      "neutral": 1208,
+      "total": 1378,
+      "scored": 170,
+      "bullish_pct": 41.8,
+      "bearish_pct": 58.2
+    }
   }
 }
