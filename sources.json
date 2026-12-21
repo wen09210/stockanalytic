@@ -1783,5 +1783,19 @@
       "bullish_pct": 38.5,
       "bearish_pct": 61.5
     }
+  },
+  "2026-12-21": {
+    "title": "■ [閒聊] 2026/12/21 盤後閒聊",
+    "url": "https://disp.cc/b/Stock/ioph",
+    "pushes": 1363,
+    "sentiment": {
+      "bullish": 62,
+      "bearish": 111,
+      "neutral": 1191,
+      "total": 1364,
+      "scored": 173,
+      "bullish_pct": 35.8,
+      "bearish_pct": 64.2
+    }
   }
 }
