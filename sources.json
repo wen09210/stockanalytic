@@ -1811,5 +1811,19 @@
       "bullish_pct": 36.9,
       "bearish_pct": 63.1
     }
+  },
+  "2026-12-23": {
+    "title": "■ [閒聊] 2026/12/23 盤後閒聊",
+    "url": "https://disp.cc/b/Stock/ioyN",
+    "pushes": 1447,
+    "sentiment": {
+      "bullish": 47,
+      "bearish": 81,
+      "neutral": 1320,
+      "total": 1448,
+      "scored": 128,
+      "bullish_pct": 36.7,
+      "bearish_pct": 63.3
+    }
   }
 }
