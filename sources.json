@@ -1883,17 +1883,17 @@
     }
   },
   "2026-12-29": {
-    "title": "■ [閒聊] 2026/12/28 盤後閒聊",
-    "url": "https://disp.cc/b/Stock/ioUi",
-    "pushes": 1440,
+    "title": "■ [閒聊] 2026/12/29 盤後閒聊",
+    "url": "https://disp.cc/b/Stock/ioYQ",
+    "pushes": 1439,
     "sentiment": {
-      "bullish": 178,
-      "bearish": 113,
-      "neutral": 1150,
-      "total": 1441,
-      "scored": 291,
-      "bullish_pct": 61.2,
-      "bearish_pct": 38.8
+      "bullish": 111,
+      "bearish": 107,
+      "neutral": 1222,
+      "total": 1440,
+      "scored": 218,
+      "bullish_pct": 50.9,
+      "bearish_pct": 49.1
     }
   }
 }
