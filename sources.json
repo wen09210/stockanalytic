@@ -1881,5 +1881,19 @@
       "bullish_pct": 30.6,
       "bearish_pct": 69.4
     }
+  },
+  "2026-12-29": {
+    "title": "■ [閒聊] 2026/12/28 盤後閒聊",
+    "url": "https://disp.cc/b/Stock/ioUi",
+    "pushes": 1440,
+    "sentiment": {
+      "bullish": 178,
+      "bearish": 113,
+      "neutral": 1150,
+      "total": 1441,
+      "scored": 291,
+      "bullish_pct": 61.2,
+      "bearish_pct": 38.8
+    }
   }
 }
